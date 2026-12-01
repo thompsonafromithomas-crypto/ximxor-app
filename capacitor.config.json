@@ -1,0 +1,12 @@
+{
+  "appId": "com.ximxor.app",
+  "appName": "Ximxor",
+  "webDir": "www",
+  "server": {
+    "url": "https://ximxor.com",
+    "cleartext": false,
+    "allowNavigation": [
+      "ximxor.com"
+    ]
+  }
+}
